@@ -7,18 +7,11 @@ them at face value—measuring what actually holds up, keeping the architecture 
 
 | Repository | Stack | What it explores |
 |---|---|---|
-| [`playwright-mcp`](https://github.com/cdr74/playwright-mcp) | TypeScript, Playwright, MCP, Docker/Podman | Controlled benchmark
-comparing Playwright MCP vs. Codegen on token cost, flakiness, and rubric-scored test quality against a resettable app fixture. |
-| [`trend_research`](https://github.com/cdr74/trend_research) | Python 3.12, PostgreSQL/`pgvector`, React/TS | Multi-stage
-ingestion, semantic convergence, and adversarial scoring pipeline for software testing & AI eval techniques, backed by a golden
-benchmark and mock-provider CI. |
-| [`news-pulse`](https://github.com/cdr74/news-pulse) | Python 3.12, SQLite, YAML, TypeScript | Lightweight, zero-container
-weekly briefing engine with heuristic anti-fluff filtering, 7-day multi-outlet deduplication, and pluggable topic profiles. |
-| [`mc_ride_analysis`](https://github.com/cdr74/mc_ride_analysis) | Kotlin/Android, Python | 400 Hz IMU/GNSS motorcycle telemetry
-logger paired with an offline Python sensor-fusion lab and automated Python-to-Kotlin port-parity tests on real-ride fixtures. |
-| [`boardgames`](https://github.com/cdr74/boardgames) | Vanilla TypeScript, SVG, Web Workers, Capacitor | Four classic board
-games behind one typed game contract, sharing a deterministic Alpha-Beta minimax engine (Zobrist hashing, 64-bit bitboards)
-offloaded to a Web Worker. |
+| [`playwright-mcp`](https://github.com/cdr74/playwright-mcp) | TypeScript, Playwright, MCP, Docker/Podman | Controlled benchmark comparing Playwright MCP vs. Codegen on token cost, flakiness, and rubric-scored test quality against a resettable app fixture. |
+| [`trend_research`](https://github.com/cdr74/trend_research) | Python 3.12, PostgreSQL/`pgvector`, React/TS | Multi-stage ingestion, semantic convergence, and adversarial scoring pipeline for software testing & AI eval techniques, backed by a golden benchmark and mock-provider CI. |
+| [`news-pulse`](https://github.com/cdr74/news-pulse) | Python 3.12, SQLite, YAML, TypeScript | Lightweight, zero-container weekly briefing engine with heuristic anti-fluff filtering, 7-day multi-outlet deduplication, and pluggable topic profiles. |
+| [`mc_ride_analysis`](https://github.com/cdr74/mc_ride_analysis) | Kotlin/Android, Python | 400 Hz IMU/GNSS motorcycle telemetry logger paired with an offline Python sensor-fusion lab and automated Python-to-Kotlin port-parity tests on real-ride fixtures. |
+| [`boardgames`](https://github.com/cdr74/boardgames) | Vanilla TypeScript, SVG, Web Workers, Capacitor | Four classic board games behind one typed game contract, sharing a deterministic Alpha-Beta minimax engine (Zobrist hashing, 64-bit bitboards) offloaded to a Web Worker. |
 
 #### Working Habits
 
